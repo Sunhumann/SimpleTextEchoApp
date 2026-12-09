@@ -1,6 +1,6 @@
 # Simple Text Echo App
 
-A take-home assignment implementing a text input screen that echoes the submitted text back to the user.
+A text input screen that echoes the submitted text back to the user.
 
 ## What the app does
 
