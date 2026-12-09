@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">Hanna_Tkachenko_Dec_9_2026</string>
+    <string name="input_field_label">Enter text</string>
+    <string name="input_field_placeholder">Type something…</string>
+    <string name="submit_button">Submit</string>
+    <string name="submitted_text_prefix">Submitted: %s</string>
 </resources>

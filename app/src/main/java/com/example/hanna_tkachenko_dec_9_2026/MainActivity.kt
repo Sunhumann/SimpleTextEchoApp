@@ -7,10 +7,8 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
+import com.example.hanna_tkachenko_dec_9_2026.input.TextEchoScreen
 import com.example.hanna_tkachenko_dec_9_2026.ui.theme.Hanna_Tkachenko_Dec_9_2026Theme
 
 class MainActivity : ComponentActivity() {
@@ -20,28 +18,11 @@ class MainActivity : ComponentActivity() {
         setContent {
             Hanna_Tkachenko_Dec_9_2026Theme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
+                    TextEchoScreen(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
             }
         }
-    }
-}
-
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    Hanna_Tkachenko_Dec_9_2026Theme {
-        Greeting("Android")
     }
 }
